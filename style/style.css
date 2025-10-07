@@ -1,0 +1,19 @@
+.caption{
+    bottom: 30px;
+    left: 30px;
+    right: 30px;
+}
+
+.image-container{
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0 , 0 ,0 , .4);
+}
+.fa-circle-xmark{
+    top: 20px ;
+    right: 20px;
+}
+
+i , img , .image-container{
+    cursor: pointer;
+}
